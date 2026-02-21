@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="300" viewBox="0 0 100 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple human silhouette for scale reference (1.75m tall) -->
+  <g fill="#C4C4C4" opacity="0.8">
+    <!-- Head -->
+    <ellipse cx="50" cy="22" rx="18" ry="20"/>
+    <!-- Neck -->
+    <rect x="43" y="40" width="14" height="12"/>
+    <!-- Torso -->
+    <path d="M30 52 L70 52 L68 135 L32 135 Z"/>
+    <!-- Left Arm -->
+    <path d="M30 52 Q22 70, 24 105 Q25 115, 28 120 L32 118 Q33 110, 32 100 Q32 75, 35 60"/>
+    <!-- Right Arm -->
+    <path d="M70 52 Q78 70, 76 105 Q75 115, 72 120 L68 118 Q67 110, 68 100 Q68 75, 65 60"/>
+    <!-- Left Leg -->
+    <path d="M32 135 Q30 180, 32 240 Q32 260, 28 295 L42 295 Q40 260, 40 240 Q42 180, 45 135"/>
+    <!-- Right Leg -->
+    <path d="M68 135 Q70 180, 68 240 Q68 260, 72 295 L58 295 Q60 260, 60 240 Q58 180, 55 135"/>
+  </g>
+</svg>
